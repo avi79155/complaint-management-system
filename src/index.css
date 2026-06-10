@@ -1,0 +1,54 @@
+.hero-section {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.hero-btn {
+  background: #ffc107;
+  border: none;
+  padding: 12px 30px;
+  font-weight: bold;
+  border-radius: 50px;
+}
+
+.custom-navbar {
+  background: linear-gradient(
+    90deg,
+    #d81010,
+    #f3b806
+  );
+  padding: 12px 0;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 600;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #000 !important;
+  background-color: #fff3cd;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
